@@ -60,6 +60,8 @@ Create detailed charts that…
 
 
 <img width="797" height="592" alt="646488913-2813ad81-6931-487d-838d-8d04b31a90b7" src="https://github.com/user-attachments/assets/2779cf8d-d073-4f9b-94b6-7080d4a5c20c" />
+
+
 # COMMUNICTION DIAGRAM:
 
 A communication diagram offers the same information as a sequence diagram, but while a sequence diagram emphasizes the time and order of events, a communication diagram emphasizes the messages exchanged between objects in an application. Sequence diagrams can fall short of offering the "big picture."
